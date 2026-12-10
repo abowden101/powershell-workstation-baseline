@@ -1,0 +1,17 @@
+# Local workstation output
+*.log
+inventory-*.json
+compliance-*.json
+firewall-state-*.json
+baseline-*.log
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets and local configuration
+*.local.json
+.env
+.env.*

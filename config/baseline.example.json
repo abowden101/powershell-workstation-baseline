@@ -1,0 +1,19 @@
+{
+    "acDisplayMinutes": 15,
+    "acSleepMinutes": 0,
+    "description": "Example values for documentation and future automation. The current scripts use parameters, not this file.",
+    "disableFirewall": false,
+    "disablePcieLinkStatePowerManagement": true,
+    "disableUsbSelectiveSuspend": true,
+    "dnsServerAddresses": [],
+    "enableRdp": false,
+    "enableWinRm": false,
+    "firewallProfiles": [
+        "Domain",
+        "Private",
+        "Public"
+    ],
+    "installNetworkEngineerTools": false,
+    "networkCategory": "Private",
+    "powerPlan": "HighPerformance"
+}
